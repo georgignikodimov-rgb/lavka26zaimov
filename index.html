@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="bg"><head><meta charset="UTF-8"><title>Лавка</title>
+<style>
+body{font-family:Arial;margin:0;background:#f4f6f9}
+header{background:#1e293b;color:#fff;padding:15px 25px;display:flex;justify-content:space-between}
+a{background:#f59e0b;color:#000;padding:8px 14px;border-radius:5px;text-decoration:none;font-weight:bold}
+.box{max-width:1000px;margin:20px auto;display:grid;grid-template-columns:2fr 1fr;gap:20px;padding:0 15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card,.cart{background:#fff;padding:15px;border-radius:8px;box-shadow:0 2px 5px #0001}
+button{width:100%;padding:8px;background:#2563eb;color:#fff;border:0;border-radius:5px;cursor:pointer}
+</style></head><body>
+<header><h3>Училищна Лавка</h3><a href="admin.html">Админ</a></header>
+<div class="box"><div class="grid">
+<div class="card"><b>Кроасан</b><p>1.80 лв. (15 бр.)</p><button>Добави</button></div>
+<div class="card"><b>Сандвич</b><p>3.20 лв. (8 бр.)</p><button>Добави</button></div>
+<div class="card"><b>Сок</b><p>1.50 лв. (22 бр.)</p><button>Добави</button></div>
+<div class="card"><b>Вода</b><p>1.00 лв. (0 бр.)</p><button disabled>Няма</button></div>
+</div><div class="cart"><h3>Поръчка</h3><p>1x Кроасан — 1.80 лв.</p><p>1x Сок — 1.50 лв.</p><b>Общо: 3.30 лв.</b><br><br><button>Потвърди</button></div></div>
+</body></html>
