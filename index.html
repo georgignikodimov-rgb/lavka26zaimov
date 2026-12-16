@@ -1,19 +1,37 @@
 <!DOCTYPE html>
-<html lang="bg"><head><meta charset="UTF-8"><title>Лавка</title>
+<html lang="bg"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Училищна Лавка</title>
 <style>
-body{font-family:Arial;margin:0;background:#f4f6f9}
-header{background:#1e293b;color:#fff;padding:15px 25px;display:flex;justify-content:space-between}
-a{background:#f59e0b;color:#000;padding:8px 14px;border-radius:5px;text-decoration:none;font-weight:bold}
-.box{max-width:1000px;margin:20px auto;display:grid;grid-template-columns:2fr 1fr;gap:20px;padding:0 15px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card,.cart{background:#fff;padding:15px;border-radius:8px;box-shadow:0 2px 5px #0001}
-button{width:100%;padding:8px;background:#2563eb;color:#fff;border:0;border-radius:5px;cursor:pointer}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f8fafc;color:#0f172a}
+header{background:#ffffff;border-bottom:1px solid #e2e8f0;padding:16px 28px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:19px;font-weight:700}.nav{text-decoration:none;background:#0f172a;color:#fff;padding:9px 15px;border-radius:10px;font-size:14px;font-weight:600}
+.wrap{max-width:1060px;margin:28px auto;padding:0 20px;display:grid;grid-template-columns:2.2fr 1fr;gap:24px;align-items:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:16px}
+.card,.cart{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px;box-shadow:0 4px 14px rgba(15,23,42,0.04)}
+.title{font-weight:700;font-size:16px;margin-bottom:6px}.price{font-size:18px;font-weight:700;color:#059669;margin-bottom:4px}.stock{font-size:13px;color:#64748b;margin-bottom:14px}.out{color:#dc2626;font-weight:600}
+button{width:100%;padding:10px 12px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:600;font-size:14px;cursor:pointer}
+button:disabled{background:#e2e8f0;color:#64748b;cursor:not-allowed}.buy{background:#059669;margin-top:14px}
+.item{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f1f5f9;font-size:14px}.total{display:flex;justify-content:space-between;font-weight:700;font-size:16px;padding-top:12px}
 </style></head><body>
-<header><h3>Училищна Лавка</h3><a href="admin.html">Админ</a></header>
-<div class="box"><div class="grid">
-<div class="card"><b>Кроасан</b><p>1.80 лв. (15 бр.)</p><button>Добави</button></div>
-<div class="card"><b>Сандвич</b><p>3.20 лв. (8 бр.)</p><button>Добави</button></div>
-<div class="card"><b>Сок</b><p>1.50 лв. (22 бр.)</p><button>Добави</button></div>
-<div class="card"><b>Вода</b><p>1.00 лв. (0 бр.)</p><button disabled>Няма</button></div>
-</div><div class="cart"><h3>Поръчка</h3><p>1x Кроасан — 1.80 лв.</p><p>1x Сок — 1.50 лв.</p><b>Общо: 3.30 лв.</b><br><br><button>Потвърди</button></div></div>
+EOFcat << 'EOF' > index.html
+<!DOCTYPE html>
+<html lang="bg"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Училищна Лавка</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f8fafc;color:#0f172a}
+header{background:#ffffff;border-bottom:1px solid #e2e8f0;padding:16px 28px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:19px;font-weight:700}.nav{text-decoration:none;background:#0f172a;color:#fff;padding:9px 15px;border-radius:10px;font-size:14px;font-weight:600}
+.wrap{max-width:1060px;margin:28px auto;padding:0 20px;display:grid;grid-template-columns:2.2fr 1fr;gap:24px;align-items:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:16px}
+.card,.cart{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px;box-shadow:0 4px 14px rgba(15,23,42,0.04)}
+.title{font-weight:700;font-size:16px;margin-bottom:6px}.price{font-size:18px;font-weight:700;color:#059669;margin-bottom:4px}.stock{font-size:13px;color:#64748b;margin-bottom:14px}.out{color:#dc2626;font-weight:600}
+button{width:100%;padding:10px 12px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:600;font-size:14px;cursor:pointer}
+button:disabled{background:#e2e8f0;color:#64748b;cursor:not-allowed}.buy{background:#059669;margin-top:14px}
+.item{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f1f5f9;font-size:14px}.total{display:flex;justify-content:space-between;font-weight:700;font-size:16px;padding-top:12px}
+</style></head><body>
+<header><div class="brand">Училищна Лавка</div><a class="nav" href="admin.html">Админ панел</a></header>
+<div class="wrap"><div class="grid">
+<div class="card"><div class="title">Кроасан с шоколад</div><div class="price">1.80 лв.</div><div class="stock">Налични: 15 бр.</div><button>Добави</button></div>
+<div class="card"><div class="title">Сандвич шунка</div><div class="price">3.20 лв.</div><div class="stock">Налични: 8 бр.</div><button>Добави</button></div>
+<div class="card"><div class="title">Натурален сок</div><div class="price">1.50 лв.</div><div class="stock">Налични: 22 бр.</div><button>Добави</button></div>
+<div class="card"><div class="title">Минерална вода</div><div class="price">1.00 лв.</div><div class="stock out">Изчерпано</div><button disabled>Няма наличност</button></div>
+</div><div class="cart"><div class="title">Поръчка</div><div class="item"><span>1x Кроасан</span><span>1.80 лв.</span></div><div class="item"><span>1x Сок</span><span>1.50 лв.</span></div><div class="total"><span>Общо</span><span>3.30 лв.</span></div><button class="buy">Потвърди поръчката</button></div></div>
 </body></html>
